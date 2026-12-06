@@ -1,6 +1,6 @@
 [package]
 name = "tacklecast"
-version = "3.0.0"
+version = "3.0.0-stereo.1"
 edition = "2021"
 
 [build-dependencies]
